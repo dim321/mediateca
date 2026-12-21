@@ -1,5 +1,13 @@
 # frozen_string_literal: true
 
+# Demo users, devices, and auctions are for local/dev/test only.
+# Production boot runs db:prepare; loading these records would create
+# publicly documented login accounts on a fresh database.
+if Rails.env.production?
+  puts "Skipping seeds in production."
+  return
+end
+
 puts "Seeding database..."
 
 # Admin user
