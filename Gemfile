@@ -12,6 +12,8 @@ gem "puma", ">= 5.0"
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails"
+# Action Cable uses websocket-driver; 0.9.2 rejects draft-75/76 handshakes (CVE-2026-140016).
+gem "websocket-driver", ">= 0.9.2"
 # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem "stimulus-rails"
 # Use Tailwind CSS [https://github.com/rails/tailwindcss-rails]
