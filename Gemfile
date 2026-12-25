@@ -48,7 +48,8 @@ gem "bootsnap", require: false
 gem "kamal", require: false
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
-gem "thruster", require: false
+# 0.1.24+ fixes cache-key collisions (GHSA-m592-hhcw-jh6f); 0.1.27+ fixes Vary handling.
+gem "thruster", ">= 0.1.30", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.2"
