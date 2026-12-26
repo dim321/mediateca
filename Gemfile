@@ -45,7 +45,8 @@ gem "solid_cable"
 gem "bootsnap", require: false
 
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", require: false
+# 2.13.0 boots kamal-proxy 0.10.5, which sets client timeouts (GHSA-4php-9m4f-pxp7).
+gem "kamal", ">= 2.13.0", require: false
 
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
